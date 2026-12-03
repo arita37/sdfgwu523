@@ -4,9 +4,9 @@ name: aa_auto_v3
 #   BRIGHT_DATA_API_KEY - Bright Data API key with Google AI Mode access
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
-  workflow_dispatch:
+  # schedule:
+  #   - cron: "*/5 * * * *"
+  # workflow_dispatch:
   
 permissions:
   contents: read
