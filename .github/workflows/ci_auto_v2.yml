@@ -3,10 +3,10 @@ name: aa_auto_v2
 # Required repository secret:
 #   BRIGHT_DATA_API_KEY - Bright Data API key with Google AI Mode access
 
-on:
-  schedule:
-    - cron: "*/7 * * * *"
-  workflow_dispatch:
+# on:
+#   schedule:
+#     - cron: "*/7 * * * *"
+#   workflow_dispatch:
   
 permissions:
   contents: write
