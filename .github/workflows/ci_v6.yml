@@ -3,9 +3,9 @@ name: aa_auto_v4
 
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
-  workflow_dispatch:
+  # schedule:
+  #   - cron: "*/5 * * * *"
+  # workflow_dispatch:
   
 permissions:
   contents: read
